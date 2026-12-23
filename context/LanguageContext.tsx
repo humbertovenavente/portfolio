@@ -25,8 +25,8 @@ const translations: Record<string, Record<Lang, string>> = {
   // Hero
   'hero.role': { en: 'Full stack developer for AI agents and cloud applications', es: 'Desarrollador full stack de agentes de IA y aplicaciones en la nube' },
   'hero.intro': {
-    en: 'At Atom I build integrations for an AI agent platform with Angular and Google Cloud. I am also a certified Scrum Master who led a remote team for a U.S. company. I work in English and Spanish from Guatemala.',
-    es: 'En Atom desarrollo integraciones para una plataforma de agentes de IA con Angular y Google Cloud. También soy Scrum Master certificado y lideré un equipo remoto para una empresa de EE. UU. Trabajo en inglés y español desde Guatemala.',
+    en: 'Systems engineer who builds AI integrations and AI models. As a certified Scrum Master, I also lead agile teams. I work remotely for U.S. and local companies, in English and Spanish.',
+    es: 'Ingeniero en sistemas que desarrolla integraciones y modelos de IA. Como Scrum Master certificado, también lidero equipos ágiles. Trabajo de forma remota para empresas de EE. UU. y locales, en inglés y español.',
   },
   'hero.devday': { en: 'First place, Atom DevDay 2026', es: 'Primer lugar, Atom DevDay 2026' },
   'hero.abroad': { en: 'Represented Guatemala in other countries', es: 'Representé a Guatemala en otros países' },

@@ -10,7 +10,7 @@ const archivo = Archivo({
 
 const title = 'Jose Najar, Full Stack Developer for AI Agents and Cloud'
 const description =
-  'Full stack developer in Guatemala building AI agents and cloud applications with Angular, React and Google Cloud. First place at Atom DevDay 2026, certified Scrum Master, remote in English and Spanish.'
+  'Systems engineer and full stack developer in Guatemala. Builds AI integrations, AI models and cloud applications, and leads agile teams as a certified Scrum Master. Remote in English and Spanish.'
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://portfolio-five-iota-6vqb6urhla.vercel.app'),
