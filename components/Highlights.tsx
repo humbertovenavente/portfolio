@@ -4,13 +4,13 @@ import { useEffect, useState } from 'react'
 import Image from 'next/image'
 import { useLanguage } from '@/context/LanguageContext'
 
-// Stock photos: public domain (NASA) and CC0 (StockSnap).
+// Stock photos: CC0, from Wikimedia Commons.
 // Strongest proof first: most visitors never scroll far past this screen.
 const highlights = [
-  { key: 'devday', href: '#recognition', image: '/panel-code.jpg', position: 'object-center' },
-  { key: 'abroad', href: '#abroad', image: '/panel-earth.jpg', position: 'object-[45%_35%]' },
-  { key: 'experience', href: '#experience', image: '/panel-work.jpg', position: 'object-[50%_65%]' },
-  { key: 'recognition', href: '#recognition', image: '/panel-graduation.jpg', position: 'object-center' },
+  { key: 'devday', href: '#recognition', image: '/panel-stage.jpg', position: 'object-[50%_35%]' },
+  { key: 'abroad', href: '#abroad', image: '/panel-flight.jpg', position: 'object-[70%_40%]' },
+  { key: 'experience', href: '#experience', image: '/panel-desk.jpg', position: 'object-[40%_45%]' },
+  { key: 'recognition', href: '#recognition', image: '/panel-caps.jpg', position: 'object-[50%_55%]' },
 ]
 
 const STEP_MS = 1100 // the whole tour stays under 5 s, so it needs no pause button
@@ -52,7 +52,7 @@ export default function Highlights() {
               href={href}
               onPointerEnter={() => open(index)}
               onFocus={() => open(index)}
-              className="relative flex h-32 items-end overflow-hidden p-4 focus-visible:outline-white focus-visible:outline-offset-[-4px] lg:h-44 lg:p-5"
+              className="relative flex h-40 items-end overflow-hidden p-4 focus-visible:outline-white focus-visible:outline-offset-[-4px] lg:h-60 lg:p-5"
             >
               <Image
                 src={image}
@@ -63,10 +63,7 @@ export default function Highlights() {
                   isActive ? 'scale-105' : ''
                 }`}
               />
-              <span
-                className={`absolute inset-0 bg-jade-deep transition-opacity duration-500 ${isActive ? 'opacity-0' : 'opacity-40'}`}
-              />
-              <span className="absolute inset-0 bg-gradient-to-t from-ink/95 via-ink/65 to-transparent" />
+              <span className="absolute inset-x-0 bottom-0 h-3/4 bg-gradient-to-t from-ink/95 via-ink/65 to-transparent" />
               <span className="relative block w-full">
                 <span className="block text-base font-bold leading-tight lg:text-lg xl:text-xl">{t(`hero.${key}`)}</span>
                 <span
