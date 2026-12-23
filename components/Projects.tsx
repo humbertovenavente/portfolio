@@ -10,6 +10,7 @@ interface Project {
   technologies: string[]
   links: { label: 'visit' | 'document' | 'presentation' | 'video'; href: string }[]
   images: string[]
+  logo?: { src: string; background: string } // stands in when there are no screenshots
 }
 
 const projects: Project[] = [
@@ -51,6 +52,7 @@ const projects: Project[] = [
     technologies: ['Odoo', 'Slack', 'Trello', 'Power BI'],
     links: [{ label: 'video', href: 'https://www.youtube.com/watch?v=uMqZmjazQdk' }],
     images: [],
+    logo: { src: '/odoo-logo.jpg', background: '#A3478A' },
   },
 ]
 
@@ -97,13 +99,15 @@ function Gallery({ images, title, featured }: { images: string[]; title: string;
 function ProjectCard({ project, featured = false }: { project: Project; featured?: boolean }) {
   const { t } = useLanguage()
   const title = t(`proj.${project.key}.title`)
-  // Wide projects put the title beside the text; the rest stack.
-  const wide = featured || project.images.length === 0
-
   return (
-    <article className={wide ? 'lg:col-span-2' : ''}>
+    <article className={featured ? 'lg:col-span-2' : project.logo ? 'grid items-center gap-x-10 lg:col-span-2 lg:grid-cols-2' : ''}>
       {project.images.length > 0 && <Gallery images={project.images} title={title} featured={featured} />}
-      <div className={`mt-6 ${wide ? 'grid gap-4 lg:grid-cols-2 lg:gap-10' : 'space-y-4'}`}>
+      {project.logo && (
+        <div className="flex aspect-[2/1] items-center justify-center rounded-lg" style={{ background: project.logo.background }}>
+          <Image src={project.logo.src} alt={`${title}, logo`} width={225} height={225} className="h-4/5 w-auto" />
+        </div>
+      )}
+      <div className={`mt-6 ${project.logo ? 'lg:mt-0 ' : ''}${featured ? 'grid gap-4 lg:grid-cols-2 lg:gap-10' : 'space-y-4'}`}>
         <h3 className={`font-bold leading-tight ${featured ? 'text-3xl sm:text-4xl' : 'text-2xl sm:text-3xl'}`}>{title}</h3>
         <div>
           <p className="max-w-[62ch] text-lg leading-relaxed">{t(`proj.${project.key}.desc`)}</p>

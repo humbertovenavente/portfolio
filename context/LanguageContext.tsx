@@ -32,6 +32,10 @@ const translations: Record<string, Record<Lang, string>> = {
   'hero.israel': { en: 'Represented Guatemala in Israel', es: 'Representé a Guatemala en Israel' },
   'hero.remote': { en: 'Remote for Panama and the U.S.', es: 'Remoto para Panamá y EE. UU.' },
   'hero.distinction': { en: 'Academic distinction, 2026', es: 'Distinción académica, 2026' },
+  'hero.devday.detail': { en: 'Hackathon with 30 selected developers', es: 'Hackathon con 30 desarrolladores' },
+  'hero.israel.detail': { en: 'With ILAN Israel Innovation Network', es: 'Con ILAN Israel Innovation Network' },
+  'hero.remote.detail': { en: 'With Atom and Best Eco Design', es: 'Con Atom y Best Eco Design' },
+  'hero.distinction.detail': { en: 'Universidad del Istmo, Guatemala', es: 'Universidad del Istmo, Guatemala' },
   'hero.downloadCV': { en: 'Download CV', es: 'Descargar CV' },
   'hero.contact': { en: 'Contact me', es: 'Contáctame' },
 

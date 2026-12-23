@@ -2,15 +2,8 @@
 
 import Image from 'next/image'
 import { FaDownload } from 'react-icons/fa'
+import Highlights from '@/components/Highlights'
 import { useLanguage } from '@/context/LanguageContext'
-
-// Strongest proof first: most visitors never scroll far past this screen.
-const highlights = [
-  { key: 'devday', href: '#recognition' },
-  { key: 'israel', href: '#abroad' },
-  { key: 'remote', href: '#experience' },
-  { key: 'distinction', href: '#recognition' },
-]
 
 export default function Hero() {
   const { t } = useLanguage()
@@ -23,7 +16,7 @@ export default function Hero() {
             Jose <br className="hidden sm:block" />
             Najar
           </h1>
-          <p className="mt-5 max-w-[24ch] text-2xl font-semibold leading-snug text-jade sm:text-3xl">
+          <p className="mt-5 max-w-[30ch] text-2xl font-semibold leading-snug text-jade sm:text-3xl">
             {t('hero.role')}
           </p>
           <p className="mt-4 max-w-[52ch] text-lg leading-relaxed text-moss">{t('hero.intro')}</p>
@@ -50,17 +43,7 @@ export default function Hero() {
           className="mx-auto w-full max-w-[240px] sm:max-w-[420px] lg:max-w-[500px] mix-blend-darken"
         />
       </div>
-      <div className="bg-jade text-white">
-        <ul className="wrap grid gap-x-8 py-3 sm:grid-cols-2 lg:grid-cols-4">
-          {highlights.map(({ key, href }) => (
-            <li key={key}>
-              <a href={href} className="block py-2.5 font-semibold leading-snug underline-offset-4 hover:underline focus-visible:outline-white">
-                {t(`hero.${key}`)}
-              </a>
-            </li>
-          ))}
-        </ul>
-      </div>
+      <Highlights />
     </section>
   )
 }
