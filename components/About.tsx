@@ -2,38 +2,42 @@
 
 import Image from 'next/image'
 import { IconType } from 'react-icons'
-import { FaBox, FaDatabase, FaJava, FaLayerGroup } from 'react-icons/fa'
+import { FaBox, FaDatabase, FaJava, FaLayerGroup, FaRobot } from 'react-icons/fa'
 import {
-  SiAmazonaws, SiAngular, SiC, SiCplusplus, SiCsharp, SiDotnet, SiDrone, SiExpress, SiFastapi,
-  SiFirebase, SiFlutter, SiGit, SiGooglecloud, SiGrafana, SiHaskell, SiJavascript, SiJenkins,
+  SiAmazonaws, SiAngular, SiC, SiCplusplus, SiCsharp, SiDocker, SiDotnet, SiDrone, SiExpress, SiFastapi,
+  SiFirebase, SiFlutter, SiGit, SiGoogle, SiGooglecloud, SiGrafana, SiHaskell, SiJavascript, SiJenkins,
   SiKotlin, SiMicrosoft, SiMicrosoftazure, SiMicrosoftsqlserver, SiMongodb, SiMysql, SiNextdotjs,
-  SiNodedotjs, SiOracle, SiPhp, SiPostgresql, SiPostman, SiPrometheus, SiPython, SiReact,
-  SiSonarqube, SiVtex, SiVuedotjs,
+  SiNodedotjs, SiOpencv, SiOracle, SiPhp, SiPostgresql, SiPostman, SiPrometheus, SiPython, SiReact,
+  SiScikitlearn, SiSonarqube, SiTensorflow, SiTypescript, SiVtex, SiVuedotjs,
 } from 'react-icons/si'
 import { useLanguage } from '@/context/LanguageContext'
 
 const stack: { key: string; items: [string, IconType][] }[] = [
   {
-    key: 'languages',
-    items: [['Python', SiPython], ['JavaScript', SiJavascript], ['Java', FaJava], ['C', SiC], ['C++', SiCplusplus], ['C#', SiCsharp], ['PHP', SiPhp], ['Haskell', SiHaskell]],
-  },
-  {
-    key: 'frameworks',
-    items: [['Angular', SiAngular], ['React', SiReact], ['Next.js', SiNextdotjs], ['Vue', SiVuedotjs], ['Node.js', SiNodedotjs], ['Express', SiExpress], ['.NET', SiDotnet], ['Blazor', FaLayerGroup], ['FastAPI', SiFastapi]],
-  },
-  { key: 'mobile', items: [['Flutter', SiFlutter], ['Kotlin', SiKotlin]] },
-  {
-    key: 'databases',
-    items: [['PostgreSQL', SiPostgresql], ['MongoDB', SiMongodb], ['MySQL', SiMysql], ['Oracle', SiOracle], ['SQL Server', SiMicrosoftsqlserver], ['Firebase', SiFirebase]],
+    key: 'ai',
+    items: [['AI agents', FaRobot], ['Gemini', SiGoogle], ['TensorFlow', SiTensorflow], ['scikit-learn', SiScikitlearn], ['OpenCV', SiOpencv]],
   },
   {
     key: 'cloud',
     items: [['Google Cloud', SiGooglecloud], ['AWS', SiAmazonaws], ['Azure', SiMicrosoftazure]],
   },
   {
-    key: 'devops',
-    items: [['Git', SiGit], ['Jenkins', SiJenkins], ['SonarQube', SiSonarqube], ['Drone', SiDrone], ['Prometheus', SiPrometheus], ['Grafana', SiGrafana], ['Postman', SiPostman]],
+    key: 'frameworks',
+    items: [['Angular', SiAngular], ['React', SiReact], ['Next.js', SiNextdotjs], ['Vue', SiVuedotjs], ['Node.js', SiNodedotjs], ['Express', SiExpress], ['.NET', SiDotnet], ['Blazor', FaLayerGroup], ['FastAPI', SiFastapi]],
   },
+  {
+    key: 'languages',
+    items: [['Python', SiPython], ['TypeScript', SiTypescript], ['JavaScript', SiJavascript], ['Java', FaJava], ['C', SiC], ['C++', SiCplusplus], ['C#', SiCsharp], ['PHP', SiPhp], ['Haskell', SiHaskell]],
+  },
+  {
+    key: 'databases',
+    items: [['PostgreSQL', SiPostgresql], ['MongoDB', SiMongodb], ['MySQL', SiMysql], ['Oracle', SiOracle], ['SQL Server', SiMicrosoftsqlserver], ['Firebase', SiFirebase]],
+  },
+  {
+    key: 'devops',
+    items: [['Docker', SiDocker], ['Git', SiGit], ['Jenkins', SiJenkins], ['SonarQube', SiSonarqube], ['Drone', SiDrone], ['Prometheus', SiPrometheus], ['Grafana', SiGrafana], ['Postman', SiPostman]],
+  },
+  { key: 'mobile', items: [['Flutter', SiFlutter], ['Kotlin', SiKotlin]] },
   {
     key: 'lowcode',
     items: [['Power Apps', SiMicrosoft], ['Oracle APEX', FaDatabase], ['Odoo', FaBox], ['VTEX', SiVtex]],

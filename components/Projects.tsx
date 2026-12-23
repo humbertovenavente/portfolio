@@ -20,12 +20,6 @@ const projects: Project[] = [
     images: ['/atom-builder-1.png'],
   },
   {
-    key: 'ontask',
-    technologies: ['MERN Stack', 'Docker', 'Amazon Web Services'],
-    links: [{ label: 'visit', href: 'https://ontasktech.com/' }],
-    images: ['/ontasktech-1.png', '/ontasktech-2.png', '/ontasktech-3.png', '/ontasktech-4.png'],
-  },
-  {
     key: 'fashion',
     technologies: ['Python', 'TensorFlow', 'scikit-learn', 'OpenCV', 'Flask', 'Docker', 'Google Cloud Storage'],
     links: [
@@ -35,16 +29,22 @@ const projects: Project[] = [
     images: ['/fashionsense-1.png', '/fashionsense-2.png', '/fashionsense-3.png', '/fashionsense-4.png'],
   },
   {
-    key: 'makeup',
-    technologies: ['TypeScript', 'React', 'Next.js', 'PostgreSQL', 'Google Cloud Platform'],
-    links: [{ label: 'visit', href: 'http://karlalehnhoffmakeup.com/' }],
-    images: ['/makeup-ecommerce-1.png', '/makeup-ecommerce-2.png', '/makeup-ecommerce-3.png', '/makeup-ecommerce-4.png'],
+    key: 'ontask',
+    technologies: ['MERN Stack', 'Docker', 'Amazon Web Services'],
+    links: [{ label: 'visit', href: 'https://ontasktech.com/' }],
+    images: ['/ontasktech-1.png', '/ontasktech-2.png', '/ontasktech-3.png', '/ontasktech-4.png'],
   },
   {
     key: 'jenkins',
     technologies: ['Jenkins', 'SonarQube'],
     links: [{ label: 'video', href: 'https://www.youtube.com/watch?v=Tl8NPgBh3cA' }],
     images: ['/jenkins-1.png', '/jenkins-2.png'],
+  },
+  {
+    key: 'makeup',
+    technologies: ['TypeScript', 'React', 'Next.js', 'PostgreSQL', 'Google Cloud Platform'],
+    links: [{ label: 'visit', href: 'http://karlalehnhoffmakeup.com/' }],
+    images: ['/makeup-ecommerce-1.png', '/makeup-ecommerce-2.png', '/makeup-ecommerce-3.png', '/makeup-ecommerce-4.png'],
   },
   {
     key: 'odoo',

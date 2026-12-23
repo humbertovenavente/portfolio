@@ -4,7 +4,7 @@ import { useState } from 'react'
 import { FaBars, FaTimes } from 'react-icons/fa'
 import { useLanguage } from '@/context/LanguageContext'
 
-const sections = ['abroad', 'about', 'experience', 'projects', 'recognition', 'certifications', 'contact']
+const sections = ['projects', 'experience', 'abroad', 'recognition', 'about', 'certifications', 'contact']
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false)

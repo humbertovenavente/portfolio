@@ -23,11 +23,15 @@ const translations: Record<string, Record<Lang, string>> = {
   'nav.close': { en: 'Close menu', es: 'Cerrar menú' },
 
   // Hero
-  'hero.role': { en: 'Computer science and systems engineer', es: 'Ingeniero en sistemas y ciencias de la computación' },
+  'hero.role': { en: 'Full stack developer for AI agents and cloud applications', es: 'Desarrollador full stack de agentes de IA y aplicaciones en la nube' },
   'hero.intro': {
-    en: 'I am an innovator, a full stack developer and a certified Scrum Master. I turn real problems into web applications and AI agents, and I lead agile teams from the first idea to delivery.',
-    es: 'Soy innovador, desarrollador full stack y Scrum Master certificado. Convierto problemas reales en aplicaciones web y agentes de IA, y lidero equipos ágiles desde la primera idea hasta la entrega.',
+    en: 'At Atom I build integrations for an AI agent platform with Angular and Google Cloud. I am also a certified Scrum Master who led a remote team for a U.S. company. I work in English and Spanish from Guatemala.',
+    es: 'En Atom desarrollo integraciones para una plataforma de agentes de IA con Angular y Google Cloud. También soy Scrum Master certificado y lideré un equipo remoto para una empresa de EE. UU. Trabajo en inglés y español desde Guatemala.',
   },
+  'hero.devday': { en: 'First place, Atom DevDay 2026', es: 'Primer lugar, Atom DevDay 2026' },
+  'hero.israel': { en: 'Represented Guatemala in Israel', es: 'Representé a Guatemala en Israel' },
+  'hero.remote': { en: 'Remote for Panama and the U.S.', es: 'Remoto para Panamá y EE. UU.' },
+  'hero.distinction': { en: 'Academic distinction, 2026', es: 'Distinción académica, 2026' },
   'hero.downloadCV': { en: 'Download CV', es: 'Descargar CV' },
   'hero.contact': { en: 'Contact me', es: 'Contáctame' },
 
@@ -169,7 +173,7 @@ const translations: Record<string, Record<Lang, string>> = {
   },
   'atomAward.link': { en: "Read Universidad del Istmo's post", es: 'Leer la publicación de la Universidad del Istmo' },
   'atomAward.alt': { en: 'Atom DevDay 2026 event poster', es: 'Afiche del evento Atom DevDay 2026' },
-  'ilanAward.title': { en: 'Second place, ILAN Innovation Awards 2025', es: 'Segundo lugar, Premios ILAN a la Innovación 2025' },
+  'ilanAward.title': { en: 'One of the winners in technology innovation, ILAN Awards 2025', es: 'Uno de los ganadores en innovación tecnológica, Premios ILAN 2025' },
   'ilanAward.desc': {
     en: 'Awarded by the Israel Innovation Network for my prototype that uses neural networks and clustering to predict local fashion trends.',
     es: 'Otorgado por Israel Innovation Network a mi prototipo con redes neuronales y clustering para predecir tendencias de moda locales.',
@@ -195,6 +199,7 @@ const translations: Record<string, Record<Lang, string>> = {
   'about.badgeAlt': { en: 'Conference badge with the name Jose Humberto Najar Venavente', es: 'Gafete del evento con el nombre Jose Humberto Najar Venavente' },
   'about.badgeCaption': { en: 'Regional Scrum Gathering Central America, November 2025', es: 'Regional Scrum Gathering Central America, noviembre de 2025' },
   'about.technologies': { en: 'Technologies I work with', es: 'Tecnologías con las que trabajo' },
+  'tech.ai': { en: 'AI and machine learning', es: 'IA y machine learning' },
   'tech.languages': { en: 'Languages', es: 'Lenguajes' },
   'tech.frameworks': { en: 'Web and frameworks', es: 'Web y frameworks' },
   'tech.mobile': { en: 'Mobile', es: 'Móvil' },
