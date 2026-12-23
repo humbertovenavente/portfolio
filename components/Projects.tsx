@@ -10,6 +10,7 @@ interface Project {
   technologies: string[]
   links: { label: 'visit' | 'document' | 'presentation' | 'video'; href: string }[]
   images: string[]
+  demoLogin?: { user: string; password: string } // public demo with sample data only
   logo?: { src: string; background: string } // stands in when there are no screenshots
 }
 
@@ -19,6 +20,13 @@ const projects: Project[] = [
     technologies: ['Angular 21', 'Analog.js', 'Gemini 2.5 Flash', 'MongoDB Atlas Vector Search', '@foblex/flow', 'Tailwind CSS', 'Vercel'],
     links: [{ label: 'visit', href: 'https://atom-one-phi.vercel.app/' }],
     images: ['/atom-builder-1.png'],
+  },
+  {
+    key: 'kore',
+    technologies: ['Next.js', 'TypeScript', 'FastAPI', 'PostgreSQL', 'Redis'],
+    links: [{ label: 'visit', href: 'https://kore-ashen.vercel.app/auth' }],
+    images: ['/kore-1.png', '/kore-2.png', '/kore-3.png', '/kore-4.png'],
+    demoLogin: { user: 'admin', password: 'admin' },
   },
   {
     key: 'fashion',
@@ -100,20 +108,26 @@ function ProjectCard({ project, featured = false }: { project: Project; featured
   const { t } = useLanguage()
   const title = t(`proj.${project.key}.title`)
   return (
-    <article className={featured ? 'lg:col-span-2' : project.logo ? 'grid items-center gap-x-10 lg:col-span-2 lg:grid-cols-2' : ''}>
+    <article className={featured ? 'lg:col-span-2' : ''}>
       {project.images.length > 0 && <Gallery images={project.images} title={title} featured={featured} />}
       {project.logo && (
         <div className="flex aspect-[2/1] items-center justify-center rounded-lg" style={{ background: project.logo.background }}>
           <Image src={project.logo.src} alt={`${title}, logo`} width={225} height={225} className="h-4/5 w-auto" />
         </div>
       )}
-      <div className={`mt-6 ${project.logo ? 'lg:mt-0 ' : ''}${featured ? 'grid gap-4 lg:grid-cols-2 lg:gap-10' : 'space-y-4'}`}>
+      <div className={`mt-6 ${featured ? 'grid gap-4 lg:grid-cols-2 lg:gap-10' : 'space-y-4'}`}>
         <h3 className={`font-bold leading-tight ${featured ? 'text-3xl sm:text-4xl' : 'text-2xl sm:text-3xl'}`}>{title}</h3>
         <div>
           <p className="max-w-[62ch] text-lg leading-relaxed">{t(`proj.${project.key}.desc`)}</p>
           <p className="mt-3 max-w-[62ch] leading-relaxed text-moss">
             {t('proj.builtWith')} {project.technologies.join(', ')}.
           </p>
+          {project.demoLogin && (
+            <p className="mt-3 leading-relaxed">
+              {t('proj.demoUser')} <strong>{project.demoLogin.user}</strong>, {t('proj.demoPassword')}{' '}
+              <strong>{project.demoLogin.password}</strong>
+            </p>
+          )}
           <div className="mt-6 flex flex-wrap gap-3">
             {project.links.map((link) => (
               <a

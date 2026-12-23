@@ -111,6 +111,13 @@ const translations: Record<string, Record<Lang, string>> = {
     en: 'A company-management platform that brings projects, employees, subscriptions, payroll settings and client interactions into one place, with dashboards, user roles and insurer integrations.',
     es: 'Una plataforma de gestión empresarial que reúne proyectos, empleados, suscripciones, nómina e interacciones con clientes en un solo lugar, con dashboards, roles de usuario e integraciones con aseguradoras.',
   },
+  'proj.demoUser': { en: 'Demo user:', es: 'Usuario de prueba:' },
+  'proj.demoPassword': { en: 'password:', es: 'contraseña:' },
+  'proj.kore.title': { en: 'Kore, from files to an AI database', es: 'Kore, de archivos a base de datos con IA' },
+  'proj.kore.desc': {
+    en: 'An admin platform where you upload an Excel file and AI turns it into a database. Teams work with admin, editor and viewer roles, and a chat answers questions across all their data. The demo uses sample data.',
+    es: 'Un administrador donde subes un archivo de Excel y la IA lo convierte en una base de datos. Los equipos trabajan con roles de administrador, editor y lector, y un chat responde preguntas sobre todos sus datos. La demo usa datos de ejemplo.',
+  },
   'proj.fashion.title': { en: 'SianKan AI', es: 'SianKan AI' },
   'proj.fashion.desc': {
     en: 'A prototype that analyzes Guatemalan fashion trends. A MobileNetV2 model trained on local fashion processes more than 16,000 images and groups them into 150 trend clusters. Recognized at the ILAN Innovation Awards 2025.',
