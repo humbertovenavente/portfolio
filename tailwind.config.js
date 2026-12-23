@@ -1,42 +1,18 @@
 /** @type {import('tailwindcss').Config} */
 module.exports = {
-  content: [
-    './pages/**/*.{js,ts,jsx,tsx,mdx}',
-    './components/**/*.{js,ts,jsx,tsx,mdx}',
-    './app/**/*.{js,ts,jsx,tsx,mdx}',
-  ],
+  content: ['./components/**/*.{ts,tsx}', './app/**/*.{ts,tsx}'],
   theme: {
     extend: {
       colors: {
-        primary: {
-          50: '#faf5ff',
-          100: '#f3e8ff',
-          200: '#e9d5ff',
-          300: '#d8b4fe',
-          400: '#c084fc',
-          500: '#a855f7',
-          600: '#9333ea',
-          700: '#7e22ce',
-          800: '#6b21a8',
-          900: '#581c87',
-        },
+        // Same grey as the studio backdrop in foto.jpg, so the portrait has no visible edge.
+        mist: '#F5F5F5',
+        ink: '#12302B',
+        moss: '#4A635D',
+        jade: { DEFAULT: '#0B6B57', pale: '#CFE5DC', deep: '#0A3F35' },
+        huipil: '#C81E6A',
       },
-      backgroundImage: {
-        'gradient-radial': 'radial-gradient(var(--tw-gradient-stops))',
-        'gradient-conic': 'conic-gradient(from 180deg at 50% 50%, var(--tw-gradient-stops))',
-      },
-      animation: {
-        'spin-slow': 'spin 20s linear infinite',
-        'counter-spin': 'counter-spin 20s linear infinite',
-      },
-      keyframes: {
-        'counter-spin': {
-          '0%': { transform: 'translate(-50%, -50%) rotate(0deg)' },
-          '100%': { transform: 'translate(-50%, -50%) rotate(-360deg)' },
-        },
-      },
+      fontFamily: { sans: ['var(--font-archivo)', 'system-ui', 'sans-serif'] },
     },
   },
   plugins: [],
 }
-

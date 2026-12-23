@@ -2,53 +2,49 @@
 @tailwind components;
 @tailwind utilities;
 
-:root {
-  --foreground-rgb: 255, 255, 255;
-  --background-start-rgb: 17, 24, 39;
-  --background-end-rgb: 17, 24, 39;
-}
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+  }
 
-body {
-  color: rgb(var(--foreground-rgb));
-  background: rgb(var(--background-start-rgb));
-}
+  body {
+    @apply bg-mist font-sans text-ink antialiased;
+  }
 
-@layer utilities {
-  .text-balance {
+  h1,
+  h2,
+  h3 {
     text-wrap: balance;
   }
-}
 
-/* Smooth scrolling */
-html {
-  scroll-behavior: smooth;
-}
-
-/* Custom scrollbar */
-::-webkit-scrollbar {
-  width: 10px;
-}
-
-::-webkit-scrollbar-track {
-  background: #1f2937;
-}
-
-::-webkit-scrollbar-thumb {
-  background: #9333ea;
-  border-radius: 5px;
-}
-
-::-webkit-scrollbar-thumb:hover {
-  background: #a855f7;
-}
-
-/* Orbital icons counter-rotation */
-@keyframes counter-spin {
-  from {
-    transform: translate(-50%, -50%) rotate(0deg);
+  :focus-visible {
+    outline: 3px solid theme('colors.huipil');
+    outline-offset: 3px;
   }
-  to {
-    transform: translate(-50%, -50%) rotate(-360deg);
+
+  summary::-webkit-details-marker {
+    display: none;
   }
 }
 
+@layer components {
+  .wrap {
+    @apply mx-auto w-full max-w-6xl px-5 sm:px-8;
+  }
+
+  .display {
+    @apply font-bold tracking-tight;
+    font-stretch: 118%;
+  }
+
+  .link {
+    @apply font-semibold underline decoration-2 underline-offset-4 transition-colors;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

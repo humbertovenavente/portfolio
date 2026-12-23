@@ -1,28 +1,28 @@
-'use client'
-
 import { LanguageProvider } from '@/context/LanguageContext'
+import Navbar from '@/components/Navbar'
 import Hero from '@/components/Hero'
-import About from '@/components/About'
-import Certifications from '@/components/Certifications'
 import Experience from '@/components/Experience'
 import Projects from '@/components/Projects'
+import Abroad from '@/components/Abroad'
+import Recognition from '@/components/Recognition'
+import About from '@/components/About'
+import Certifications from '@/components/Certifications'
 import Contact from '@/components/Contact'
-import Navbar from '@/components/Navbar'
-import ChatBot from '@/components/ChatBot'
 
 export default function Home() {
   return (
     <LanguageProvider>
-      <main className="min-h-screen">
-        <Navbar />
+      <Navbar />
+      <main>
         <Hero />
+        <Abroad />
         <About />
-        <Certifications />
         <Experience />
         <Projects />
-        <Contact />
-        <ChatBot />
+        <Recognition />
+        <Certifications />
       </main>
+      <Contact />
     </LanguageProvider>
   )
 }
