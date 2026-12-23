@@ -7,9 +7,9 @@ import { useLanguage } from '@/context/LanguageContext'
 // Strongest proof first: most visitors never scroll far past this screen.
 const highlights = [
   { key: 'devday', href: '#recognition', image: '/atom-devday-banner.png', position: 'object-top' },
-  { key: 'israel', href: '#abroad', image: '/ilan-israel-2.jpg', position: 'object-[50%_65%]' },
-  { key: 'remote', href: '#experience', image: '/panama-team.jpg', position: 'object-[50%_40%]' },
-  { key: 'distinction', href: '#recognition', image: '/universidad-del-istmo.jpg', position: 'object-[50%_18%]' },
+  { key: 'abroad', href: '#abroad', image: '/ilan-israel-2.jpg', position: 'object-[50%_65%]' },
+  { key: 'experience', href: '#experience', image: '/panama-team.jpg', position: 'object-[50%_40%]' },
+  { key: 'recognition', href: '#recognition', image: '/universidad-del-istmo.jpg', position: 'object-[50%_18%]' },
 ]
 
 const STEP_MS = 1100 // the whole tour stays under 5 s, so it needs no pause button
