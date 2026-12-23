@@ -30,7 +30,11 @@ const person = {
   nationality: 'Guatemala',
   worksFor: { '@type': 'Organization', name: 'Atom' },
   alumniOf: { '@type': 'CollegeOrUniversity', name: 'Universidad del Istmo' },
-  award: ['First place, Atom DevDay 2026', 'Second place, ILAN Innovation Awards 2025'],
+  award: [
+    'First place, Atom DevDay 2026',
+    'Second place, ILAN Innovation Awards 2025',
+    'Academic distinction, Universidad del Istmo, 2026',
+  ],
   sameAs: [
     'https://www.linkedin.com/in/humberto-venavente-09873624a/',
     'https://github.com/humbertovenavente',

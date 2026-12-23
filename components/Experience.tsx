@@ -16,7 +16,7 @@ interface Job {
 
 const employment: Job[] = [
   { key: 'atom', company: 'Atom', logo: '/atom.png', start: [2026, 3] },
-  { key: 'besteco', company: 'Best Eco Design', logo: '/bestecodesign.jpeg', start: [2025, 4], end: [2026, 12] },
+  { key: 'besteco', company: 'Best Eco Design', logo: '/bestecodesign.jpeg', start: [2025, 4], end: [2027, 1] },
   { key: 'apparel', company: 'Apparel Links', logo: '/apparellinks.png', start: [2025, 11], end: [2026, 3] },
   { key: 'imagen', company: 'Imagen y Color', logo: '/imagen-y-color.jpg', start: [2024, 9], end: [2025, 9] },
 ]

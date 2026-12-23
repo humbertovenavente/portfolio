@@ -161,7 +161,7 @@ const translations: Record<string, Record<Lang, string>> = {
   'israel.groupAlt': { en: 'The group waving in front of the sea in Israel', es: 'El grupo saludando frente al mar en Israel' },
 
   // Awards
-  'awards.title': { en: 'Awards', es: 'Premios' },
+  'awards.title': { en: 'Recognition', es: 'Reconocimientos' },
   'atomAward.title': { en: 'First place, Atom DevDay 2026', es: 'Primer lugar, Atom DevDay 2026' },
   'atomAward.desc': {
     en: 'A hackathon by Atom, backed by Meta and Google Cloud, with 30 selected developers. Adrián Sánchez and I built the AI agent platform for a car dealership shown above.',
@@ -176,6 +176,12 @@ const translations: Record<string, Record<Lang, string>> = {
   },
   'ilanAward.link': { en: 'Read the article about the awards', es: 'Leer el artículo sobre los premios' },
   'ilanAward.alt': { en: 'ILAN Innovation Awards certificate for Jose Humberto Najar Venavente', es: 'Diploma de los Premios ILAN para José Humberto Najar Venavente' },
+  'unisAward.title': { en: 'Academic distinction, 2026', es: 'Distinción académica, 2026' },
+  'unisAward.desc': {
+    en: 'Awarded by Universidad del Istmo for my academic performance in Computer Science and Systems Engineering.',
+    es: 'Otorgada por la Universidad del Istmo por mi rendimiento académico en Ingeniería en Informática y Sistemas.',
+  },
+  'unisAward.alt': { en: 'Universidad del Istmo logo', es: 'Logo de la Universidad del Istmo' },
 
   // About
   'about.title': { en: 'About me', es: 'Sobre mí' },
