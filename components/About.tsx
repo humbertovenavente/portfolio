@@ -4,8 +4,8 @@ import Image from 'next/image'
 import { IconType } from 'react-icons'
 import { FaBox, FaDatabase, FaJava, FaLayerGroup, FaRobot } from 'react-icons/fa'
 import {
-  SiAmazonaws, SiAngular, SiC, SiCplusplus, SiCsharp, SiDocker, SiDotnet, SiDrone, SiExpress, SiFastapi,
-  SiFirebase, SiFlutter, SiGit, SiGoogle, SiGooglecloud, SiGrafana, SiHaskell, SiJavascript, SiJenkins,
+  SiAmazonaws, SiAngular, SiBitbucket, SiC, SiCplusplus, SiCsharp, SiDocker, SiDotnet, SiDrone, SiExpress, SiFastapi,
+  SiFirebase, SiFlutter, SiGit, SiGithub, SiGoogle, SiGooglecloud, SiGrafana, SiHaskell, SiJavascript, SiJenkins,
   SiKotlin, SiMicrosoft, SiMicrosoftazure, SiMicrosoftsqlserver, SiMongodb, SiMysql, SiNextdotjs,
   SiNodedotjs, SiOpencv, SiOracle, SiPhp, SiPostgresql, SiPostman, SiPrometheus, SiPython, SiReact,
   SiScikitlearn, SiSonarqube, SiTensorflow, SiTypescript, SiVtex, SiVuedotjs,
@@ -35,7 +35,7 @@ const stack: { key: string; items: [string, IconType][] }[] = [
   },
   {
     key: 'devops',
-    items: [['Docker', SiDocker], ['Git', SiGit], ['Jenkins', SiJenkins], ['SonarQube', SiSonarqube], ['Drone', SiDrone], ['Prometheus', SiPrometheus], ['Grafana', SiGrafana], ['Postman', SiPostman]],
+    items: [['Docker', SiDocker], ['Git', SiGit], ['GitHub', SiGithub], ['Bitbucket', SiBitbucket], ['Jenkins', SiJenkins], ['SonarQube', SiSonarqube], ['Drone', SiDrone], ['Prometheus', SiPrometheus], ['Grafana', SiGrafana], ['Postman', SiPostman]],
   },
   { key: 'mobile', items: [['Flutter', SiFlutter], ['Kotlin', SiKotlin]] },
   {

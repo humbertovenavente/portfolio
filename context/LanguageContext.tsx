@@ -90,6 +90,13 @@ const translations: Record<string, Record<Lang, string>> = {
     es: 'Contribuí al desarrollo de aplicaciones con Oracle APEX, mejorando flujos de trabajo internos e interfaces de usuario.',
   },
 
+  // GitHub
+  'github.title': { en: 'GitHub contributions in 2026', es: 'contribuciones en GitHub en 2026' },
+  'github.link': { en: 'View my GitHub', es: 'Ver mi GitHub' },
+  'github.alt': { en: 'Calendar of daily GitHub activity from December 2025 to December 2026', es: 'Calendario de actividad diaria en GitHub de diciembre de 2025 a diciembre de 2026' },
+  'github.less': { en: 'Less', es: 'Menos' },
+  'github.more': { en: 'More', es: 'Más' },
+
   // Projects
   'proj.title': { en: 'Projects', es: 'Proyectos' },
   'proj.builtWith': { en: 'Built with', es: 'Construido con' },

@@ -2,6 +2,7 @@ import { LanguageProvider } from '@/context/LanguageContext'
 import Navbar from '@/components/Navbar'
 import Hero from '@/components/Hero'
 import Experience from '@/components/Experience'
+import Contributions from '@/components/Contributions'
 import Projects from '@/components/Projects'
 import Abroad from '@/components/Abroad'
 import Recognition from '@/components/Recognition'
@@ -15,6 +16,7 @@ export default function Home() {
       <Navbar />
       <main>
         <Hero />
+        <Contributions />
         <Projects />
         <Experience />
         <Abroad />
