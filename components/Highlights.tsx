@@ -4,12 +4,13 @@ import { useEffect, useState } from 'react'
 import Image from 'next/image'
 import { useLanguage } from '@/context/LanguageContext'
 
+// Stock photos: public domain (NASA) and CC0 (StockSnap).
 // Strongest proof first: most visitors never scroll far past this screen.
 const highlights = [
-  { key: 'devday', href: '#recognition', image: '/atom-devday-banner.png', position: 'object-top' },
-  { key: 'abroad', href: '#abroad', image: '/ilan-israel-2.jpg', position: 'object-[50%_65%]' },
-  { key: 'experience', href: '#experience', image: '/panama-team.jpg', position: 'object-[50%_40%]' },
-  { key: 'recognition', href: '#recognition', image: '/universidad-del-istmo.jpg', position: 'object-[50%_18%]' },
+  { key: 'devday', href: '#recognition', image: '/panel-code.jpg', position: 'object-center' },
+  { key: 'abroad', href: '#abroad', image: '/panel-earth.jpg', position: 'object-[45%_35%]' },
+  { key: 'experience', href: '#experience', image: '/panel-work.jpg', position: 'object-[50%_65%]' },
+  { key: 'recognition', href: '#recognition', image: '/panel-graduation.jpg', position: 'object-center' },
 ]
 
 const STEP_MS = 1100 // the whole tour stays under 5 s, so it needs no pause button
@@ -63,9 +64,9 @@ export default function Highlights() {
                 }`}
               />
               <span
-                className={`absolute inset-0 bg-jade-deep transition-opacity duration-500 ${isActive ? 'opacity-10' : 'opacity-60'}`}
+                className={`absolute inset-0 bg-jade-deep transition-opacity duration-500 ${isActive ? 'opacity-0' : 'opacity-40'}`}
               />
-              <span className="absolute inset-0 bg-gradient-to-t from-ink via-ink/60 to-transparent" />
+              <span className="absolute inset-0 bg-gradient-to-t from-ink/95 via-ink/65 to-transparent" />
               <span className="relative block w-full">
                 <span className="block text-base font-bold leading-tight lg:text-lg xl:text-xl">{t(`hero.${key}`)}</span>
                 <span
